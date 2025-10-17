@@ -1,0 +1,4 @@
+{
+  "season_summary": "Generate a 150-word recap for a League of Legends player using their stats: {main_champion}, most-played role: {main_role}, top improvement: {improvement_stat}, biggest comeback: {highlight_match}. Keep it energetic and use gamer slang.",
+  "highlight_match": "Write a 100-word highlight for a player who, using {champion}, scored {kills} kills in a match with a major comeback. Make it hype and fun."
+}
